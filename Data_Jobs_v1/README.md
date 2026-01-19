@@ -1,7 +1,7 @@
 # Data Jobs Dashboard w/ Power Bi
 
 ![Dashboard Page 1](/images/Project1_Page1.png)
-<a href="https://app.powerbi.com/links/4rJar_ic87?ctid=c988359e-2316-449b-a844-66ce0057ec93&pbi_source=linkShare" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
+<a href="https://app.powerbi.com/view?r=eyJrIjoiNTdkYTJlNjItMDJmMy00YjVhLWIwNDYtNjFiMTY1NTMyMGZlIiwidCI6ImM5ODgzNTllLTIzMTYtNDQ5Yi1hODQ0LTY2Y2UwMDU3ZWM5MyJ9" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
 
 
 ## Introduction
